@@ -1,3 +1,6 @@
+ <p align="center">
+  <img src="./banner.png" alt="Mohit Raj" width="100%" />
+</p>
 ### 👨‍💻 About Me
 
 I'm **Mohit Raj**, a B.Tech student specializing in Artificial Intelligence and Machine Learning at BMS Institute of Technology and Management, Bengaluru.
